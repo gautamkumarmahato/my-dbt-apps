@@ -5,3 +5,20 @@ sources:
     schema: public
     tables:
       - name: users
+
+models:
+- name: select_users
+  description: "Select users from the users table"
+  columns:
+  - name: user_id
+    description: "Unique identifier for the user"
+  - name: full_name
+    description: "Full name of the user"
+  - name: email
+    description: "Email of the user"
+  - name: phone
+    description: "Phone number of the user"
+  - name: address
+    description: "Address of the user"
+  - name: created_at
+    description: "Timestamp when the user was created"

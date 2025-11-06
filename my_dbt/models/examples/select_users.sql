@@ -1,5 +1,5 @@
 -- models/example/select_users.sql
-{{ config(materialized='view') }}
+{{ config(materialized='table') }}
 
 with base_users as (
     select *
